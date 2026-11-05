@@ -14,6 +14,10 @@ Open **Canvas effects** (the magic wand) in the Scene Controls. The **Effect Pai
 | Polygon | Click-drag the first side, click to add corners, double-click or click the first corner to close |
 | Eraser | Paint away from the current area (or from every area under it when none is current) |
 
+The Scene Controls also have three buttons: **Effect of the current area** (opens its effect window), **Show the Effect Painter**, and **Delete all effect areas on this scene** (asks first; Ctrl+Z brings them back while the scene stays open).
+
+Only the GM sees the **Canvas effects** controls.
+
 ## The current area
 
 - Everything you paint goes into the **current area**. When there is none, the next stroke starts a new area. **New area** in the Effect Painter, or Esc, lets go of the current one.
